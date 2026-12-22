@@ -66,8 +66,8 @@ body.ember .site-nav a:hover { text-decoration: underline; text-decoration-thick
 body.ember .site-nav a[aria-current="page"] { font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--ember); text-underline-offset: 6px; }
 body.ember .btn.menu-btn { display: none; }
 
-/* Under 920px the links fold into a disclosure; Contact stays visible beside it. Without JS the list simply shows. */
-@media (max-width: 919px) {
+/* Under 1080px the links fold into a disclosure; Contact stays visible beside it. Without JS the list simply shows. */
+@media (max-width: 1079px) {
   html.js body.ember .btn.menu-btn { display: inline-flex; }
   .site-head .wrap { flex-wrap: wrap; }
   .site-nav { order: 5; flex: 1 0 100%; }
@@ -75,7 +75,7 @@ body.ember .btn.menu-btn { display: none; }
   .site-nav a { width: 100%; font-size: 19px; }
   .js .site-nav[data-open="false"] { display: none; }
 }
-@media (min-width: 920px) { .site-nav { order: 0; } }
+@media (min-width: 1080px) { .site-nav { order: 0; } }
 
 /* ---------- buttons: the half ring is the radius ---------- */
 body.ember .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 30px 0 24px; border: 2px solid var(--char); border-radius: 8px 999px 999px 8px; background: transparent; color: var(--char); font: 600 17px/1.1 var(--text); letter-spacing: .005em; text-decoration: none; cursor: pointer; }
@@ -244,7 +244,7 @@ body.ember .site-foot a:hover { text-decoration: underline; text-decoration-colo
 .cols--shot { grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); align-items: center; }
 @media (max-width: 899px) { .cols--shot { grid-template-columns: 1fr; } }
 
-@media (max-width: 919px) {
+@media (max-width: 1079px) {
   .site-head .wrap { gap: 8px; flex-wrap: wrap; }
   body.ember .brand { font-size: 19px; gap: 8px; }
   body.ember .btn--sm { padding: 0 16px 0 14px; }
