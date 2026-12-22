@@ -6,34 +6,34 @@
   },
   "ticker": [
     {
+      "date": "2026-12-22",
+      "title": "NanSnappa is out, and Midgardsson has a home here",
+      "link": "/music/",
+      "kind": "Music"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "NivKode stays free: 20 November update",
+      "link": "/updates/",
+      "kind": "Product update"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "NivKode 0.2 beta is out: 13 November update",
+      "link": "/updates/",
+      "kind": "Product update"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "NivKode launch target moves to Friday 13 November: 21 October update",
+      "link": "/updates/",
+      "kind": "Product update"
+    },
+    {
       "date": "2026-10-11",
       "title": "NivKode workspace fix accepted, and release rules: 11 October update",
       "link": "/updates/",
       "kind": "Product update"
-    },
-    {
-      "date": "2026-10-10",
-      "title": "NivKode release test and desktop fixes: 10 October update",
-      "link": "/updates/",
-      "kind": "Product update"
-    },
-    {
-      "date": "2026-10-09",
-      "title": "NivKode re-tested, next release candidate chosen: 9 October update",
-      "link": "/updates/",
-      "kind": "Product update"
-    },
-    {
-      "date": "2026-10-06",
-      "title": "NivKode 0.1.0 review candidate: 6 October update",
-      "link": "/updates/",
-      "kind": "Product update"
-    },
-    {
-      "date": "2026-10-04",
-      "title": "NivKode 0.1.0 RC8 is a review candidate",
-      "link": "/updates/",
-      "kind": "Product and research update"
     }
   ],
   "pages": {
